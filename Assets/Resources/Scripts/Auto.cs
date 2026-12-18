@@ -105,6 +105,8 @@ public class Auto : MonoBehaviour
     {
         //Detiene corrutina especificada
         StopCoroutine(miCorrutina);
+        flag = false;
+        miCorrutina = null;
     }
 
 

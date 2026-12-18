@@ -44,7 +44,7 @@ PlayerSettings:
     duration: 2
   - logo: {fileID: -8781785841805231435, guid: c8c531bf15b148340a74bf7c39ee941d, type: 3}
     duration: 2
-  - logo: {fileID: -2823389138168796340, guid: 86a52c4e7d3c63340b0acb9efce6a7db, type: 3}
+  - logo: {fileID: 2836531496086079979, guid: 7c0c089aa83c22b4dbe6807b384d461f, type: 3}
     duration: 2
   - logo: {fileID: -3571185312292891538, guid: 8036f83d5d550524ba68dfd76df3d561, type: 3}
     duration: 2
@@ -152,7 +152,8 @@ PlayerSettings:
   visionOSBundleVersion: 1.0
   tvOSBundleVersion: 1.0
   bundleVersion: 1.0
-  preloadedAssets: []
+  preloadedAssets:
+  - {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   metroInputSource: 0
   wsaTransparentSwapchain: 0
   xboxOneDisableKinectGpuReservation: 1
